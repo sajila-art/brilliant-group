@@ -637,3 +637,41 @@ function initConsultationForm() {
     }, 900);
   });
 }
+
+
+/* ---------- Top Scroll Progress Bar & Topbar Live Chat Trigger ---------- */
+document.addEventListener('DOMContentLoaded', () => {
+  initScrollProgress();
+  initTopbarChat();
+});
+
+function initScrollProgress() {
+  const bar = document.createElement('div');
+  bar.className = 'scroll-progress';
+  bar.setAttribute('aria-hidden', 'true');
+  document.body.prepend(bar);
+
+  const update = () => {
+    const doc = document.documentElement;
+    const max = doc.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? Math.min((window.scrollY / max) * 100, 100) : 0;
+    bar.style.width = pct + '%';
+  };
+
+  window.addEventListener('scroll', update, { passive: true });
+  update();
+}
+
+function initTopbarChat() {
+  document.querySelectorAll('[data-open-chat]').forEach(el => {
+    el.addEventListener('click', e => {
+      e.preventDefault();
+      const box = document.getElementById('chat-box');
+      const input = document.getElementById('chat-input');
+      if (box) {
+        box.classList.add('open');
+        if (input) input.focus();
+      }
+    });
+  });
+}

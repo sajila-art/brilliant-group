@@ -2664,3 +2664,98 @@ body {
     height: 175px;
   }
 }
+
+
+/* ==========================================================================
+   Agency Polish: Scroll Progress Bar, Rich Mega-Menu & 3D Icon Badges
+   ========================================================================== */
+
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0%;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  z-index: 120;
+  transition: width 0.08s linear;
+}
+
+.topbar-chat {
+  color: var(--accent-bright);
+  font-weight: 700;
+  text-decoration: underline;
+  cursor: pointer;
+  background: none;
+  border: 0;
+  font: inherit;
+  padding: 0 4px;
+}
+
+.topbar-chat:hover {
+  color: #ffffff;
+}
+
+/* ---------- Rich Mega-Dropdown with Icon Badges ---------- */
+.nav-dropdown.mega {
+  min-width: 340px;
+  padding: 12px;
+  display: grid;
+  gap: 6px;
+}
+
+.nav-dropdown.mega-wide {
+  min-width: 560px;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.mega-item {
+  display: flex !important;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px !important;
+  border-radius: 12px;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.mega-item:hover {
+  background: var(--soft) !important;
+  padding-left: 14px !important;
+}
+
+.ico3d {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: linear-gradient(145deg, var(--sage-soft), #ffffff);
+  border: 1px solid var(--line);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+  display: grid;
+  place-items: center;
+  font-size: 17px;
+  flex-shrink: 0;
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.mega-item:hover .ico3d {
+  transform: scale(1.06);
+  background: linear-gradient(145deg, var(--accent-soft), #ffffff);
+  border-color: var(--accent);
+}
+
+.mega-item span strong {
+  display: block;
+  font-size: 13.5px;
+  color: var(--ink);
+  line-height: 1.25;
+}
+
+.mega-item span small {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--muted);
+  margin-top: 2px;
+  line-height: 1.3;
+}
