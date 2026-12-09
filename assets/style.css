@@ -3558,3 +3558,23 @@ h1, h2, h3, p {
 .chat-box.open {
   display: flex !important;
 }
+
+/* ---------- Unified Header & Menu Font Across All 5 Pages ---------- */
+.header .links a,
+.header .mobile-nav a {
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-weight: 600;
+  font-size: 13.5px;
+  letter-spacing: 0;
+}
+
+/* ---------- Unified Header Active & Hover Colors Across All Pages ---------- */
+.header .links a:hover,
+.header .links a.active,
+.header .mobile-nav a.active {
+  color: #1b5e8a;
+}
+
+.header .links a::after {
+  background: #ffa400;
+}
