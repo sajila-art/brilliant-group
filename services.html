@@ -5,6 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Consulting & Operational Services — Brilliant International Solutions (BIS), Saudi Arabia.">
   <title>Consulting &amp; Operational Services | Brilliant International Solutions</title>
+  <!-- Bootstrap 5 Grid -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap-grid.min.css">
+  <!-- AOS Scroll Animations -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  <!-- Custom CSS Variables & Theme -->
   <link rel="stylesheet" href="assets/style.css">
   <script defer src="assets/app.js"></script>
 </head>
@@ -23,7 +28,7 @@
           <span class="brandmark">✦</span>
           <span>BRILLIANT<small>INTERNATIONAL SOLUTIONS</small></span>
         </a>
-        <nav class="links">
+        <nav class="links" aria-label="Main navigation">
           <a href="index.html">Home</a>
           <div class="nav-item">
             <a href="about.html">About &amp; Approach ▾</a>
@@ -81,7 +86,7 @@
         <a class="btn" href="contact.html#consultation-form">Free Assessment →</a>
         <button class="menu" aria-label="Open menu" onclick="document.querySelector('.mobile-nav').classList.toggle('open')">☰</button>
       </div>
-      <nav class="mobile-nav">
+      <nav class="mobile-nav" aria-label="Mobile navigation">
         <a href="index.html">Home</a>
         <a href="about.html">About &amp; Approach</a>
         <a class="active" href="services.html">Services</a>
@@ -92,224 +97,330 @@
   </header>
 
   <main>
-    <section class="pagehero">
-      <div class="wrap">
+    <section class="pagehero services-hero">
+      <div class="wrap" data-aos="fade-up">
         <div class="crumb">Home / Consulting &amp; Operational Services</div>
         <span class="eyebrow">✦ Campus Operations &amp; Annual Support</span>
         <h1>Consulting &amp; Operational Services</h1>
         <p>We support schools across various curricula on AI-robotic innovation and institutional operations. Click any card below to inspect deliverables.</p>
         <div class="actions" style="margin-top:22px">
-          <a class="btn" href="contact.html">Book a Consultation →</a>
+          <a class="btn" href="contact.html#consultation-form">Book a Consultation →</a>
         </div>
       </div>
     </section>
 
-    <!-- Campus Operations & Annual Support Visual Grid -->
-    <section id="catalogue" class="section reveal">
+    <!-- Bootstrap 5 Grid + AOS + Lucide Icons + WebP Visual Cards -->
+    <section id="catalogue" class="section">
       <div class="wrap">
-        <div class="section-head">
+        <div class="section-head" data-aos="fade-up">
           <span class="eyebrow">Campus Operations &amp; Annual Support</span>
           <h2>End-to-End School Solutions</h2>
           <p>Select any service card to view full scope and consultation options.</p>
         </div>
 
-        <div class="ces-grid">
-          <article class="ces-card" data-detail-card
-            data-img="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85"
-            data-tag="Staffing"
-            data-title="Educational Staffing &amp; Cadres"
-            data-desc="Source, vet, and place experienced administrative professionals and specialized educational cadres who fit your school’s culture."
-            data-points="Rigorous candidate vetting|Cultural &amp; curriculum alignment|Administrative &amp; teaching placements">
-            <div class="ces-thumb">
-              <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=700&q=80" alt="Educational Staffing &amp; Cadres">
-              <span class="ces-badge">Staffing</span>
-            </div>
-            <div class="ces-info">
-              <div>
-                <h3>Educational Staffing &amp; Cadres</h3>
-                <p>Source, vet, and place experienced professionals.</p>
+        <div class="row g-4">
+          <div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+            <article class="ces-card h-100" data-detail-card
+              data-img="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85&fm=webp"
+              data-tag="Staffing"
+              data-title="Educational Staffing &amp; Cadres"
+              data-desc="Source, vet, and place experienced administrative professionals and specialized educational cadres who fit your school’s culture."
+              data-points="Rigorous candidate vetting|Cultural &amp; curriculum alignment|Administrative &amp; teaching placements">
+              <div class="ces-thumb">
+                <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=700&q=80&fm=webp" alt="Educational Staffing &amp; Cadres" loading="lazy" decoding="async">
+                <span class="ces-badge">Staffing</span>
               </div>
-              <span class="ces-more">View Details →</span>
-            </div>
-          </article>
+              <div class="ces-info">
+                <div>
+                  <span class="ces-lucide" aria-hidden="true"><i data-lucide="users"></i></span>
+                  <h3>Educational Staffing &amp; Cadres</h3>
+                  <p>Source, vet, and place experienced professionals.</p>
+                </div>
+                <span class="ces-more">View Details →</span>
+              </div>
+            </article>
+          </div>
 
-          <article class="ces-card" data-detail-card
-            data-img="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=900&q=85"
-            data-tag="Inclusive Learning"
-            data-title="Special Education &amp; Play Equipment"
-            data-desc="Special education tools, play equipment, and dedicated care-taking services delivered both on-site and off-site."
-            data-points="Special education assistive tools|Safe play &amp; sensory equipment|On-site &amp; off-site care-taking">
-            <div class="ces-thumb">
-              <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=700&q=80" alt="Special Education &amp; Play Equipment">
-              <span class="ces-badge">Special Ed</span>
-            </div>
-            <div class="ces-info">
-              <div>
-                <h3>Special Education &amp; Care-Taking</h3>
-                <p>Tools, play equipment &amp; on-site/off-site support.</p>
+          <div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="80">
+            <article class="ces-card h-100" data-detail-card
+              data-img="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=900&q=85&fm=webp"
+              data-tag="Inclusive Learning"
+              data-title="Special Education &amp; Play Equipment"
+              data-desc="Special education tools, play equipment, and dedicated care-taking services delivered both on-site and off-site."
+              data-points="Special education assistive tools|Safe play &amp; sensory equipment|On-site &amp; off-site care-taking">
+              <div class="ces-thumb">
+                <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=700&q=80&fm=webp" alt="Special Education &amp; Play Equipment" loading="lazy" decoding="async">
+                <span class="ces-badge">Special Ed</span>
               </div>
-              <span class="ces-more">View Details →</span>
-            </div>
-          </article>
+              <div class="ces-info">
+                <div>
+                  <span class="ces-lucide" aria-hidden="true"><i data-lucide="heart-handshake"></i></span>
+                  <h3>Special Education &amp; Care-Taking</h3>
+                  <p>Tools, play equipment &amp; on-site/off-site support.</p>
+                </div>
+                <span class="ces-more">View Details →</span>
+              </div>
+            </article>
+          </div>
 
-          <article class="ces-card" data-detail-card
-            data-img="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=85"
-            data-tag="AI-Robotic Labs"
-            data-title="Educational Supplies &amp; Kits"
-            data-desc="Equip AI-robotic classrooms and laboratories with high-quality teaching materials and custom-curated supply kits for experiments and projects."
-            data-points="Turnkey AI-robotic lab equipment|Custom-curated experiment kits|Project-based teaching materials">
-            <div class="ces-thumb">
-              <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=700&q=80" alt="Educational Supplies &amp; Kits">
-              <span class="ces-badge">Labs &amp; Kits</span>
-            </div>
-            <div class="ces-info">
-              <div>
-                <h3>Educational Supplies &amp; Kits</h3>
-                <p>Equip AI-robotic classrooms and laboratories.</p>
+          <div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="160">
+            <article class="ces-card h-100" data-detail-card
+              data-img="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=85&fm=webp"
+              data-tag="AI-Robotic Labs"
+              data-title="Educational Supplies &amp; Kits"
+              data-desc="Equip AI-robotic classrooms and laboratories with high-quality teaching materials and custom-curated supply kits for experiments and projects."
+              data-points="Turnkey AI-robotic lab equipment|Custom-curated experiment kits|Project-based teaching materials">
+              <div class="ces-thumb">
+                <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=700&q=80&fm=webp" alt="Educational Supplies &amp; Kits" loading="lazy" decoding="async">
+                <span class="ces-badge">Labs &amp; Kits</span>
               </div>
-              <span class="ces-more">View Details →</span>
-            </div>
-          </article>
+              <div class="ces-info">
+                <div>
+                  <span class="ces-lucide" aria-hidden="true"><i data-lucide="cpu"></i></span>
+                  <h3>Educational Supplies &amp; Kits</h3>
+                  <p>Equip AI-robotic classrooms and laboratories.</p>
+                </div>
+                <span class="ces-more">View Details →</span>
+              </div>
+            </article>
+          </div>
 
-          <article class="ces-card" data-detail-card
-            data-img="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=85"
-            data-tag="Campus Safety"
-            data-title="AI-Enabled Campus Safety &amp; Security"
-            data-desc="Implement comprehensive safety protocols, student transportation tracking, and security infrastructure to protect students, staff, and visitors."
-            data-points="AI-enabled campus safety protocols|Secure student transport &amp; gate sync|Real-time parent &amp; admin alerts">
-            <div class="ces-thumb">
-              <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=80" alt="AI-Enabled Campus Safety &amp; Security">
-              <span class="ces-badge">Safety</span>
-            </div>
-            <div class="ces-info">
-              <div>
-                <h3>AI-Enabled Campus Safety</h3>
-                <p>Comprehensive safety &amp; security infrastructure.</p>
+          <div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="240">
+            <article class="ces-card h-100" data-detail-card
+              data-img="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=85&fm=webp"
+              data-tag="Campus Safety"
+              data-title="AI-Enabled Campus Safety &amp; Security"
+              data-desc="Implement comprehensive safety protocols, student transportation tracking, and security infrastructure to protect students, staff, and visitors."
+              data-points="AI-enabled campus safety protocols|Secure student transport &amp; gate sync|Real-time parent &amp; admin alerts">
+              <div class="ces-thumb">
+                <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=80&fm=webp" alt="AI-Enabled Campus Safety &amp; Security" loading="lazy" decoding="async">
+                <span class="ces-badge">Safety</span>
               </div>
-              <span class="ces-more">View Details →</span>
-            </div>
-          </article>
+              <div class="ces-info">
+                <div>
+                  <span class="ces-lucide" aria-hidden="true"><i data-lucide="shield-check"></i></span>
+                  <h3>AI-Enabled Campus Safety</h3>
+                  <p>Comprehensive safety &amp; security infrastructure.</p>
+                </div>
+                <span class="ces-more">View Details →</span>
+              </div>
+            </article>
+          </div>
 
-          <article class="ces-card" data-detail-card
-            data-img="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=900&q=85"
-            data-tag="School Events"
-            data-title="Milestone Events &amp; Dome Shows"
-            data-desc="Plan and execute polished, memorable school shows, dome shows, graduations, and ceremonies that celebrate school success."
-            data-points="Immersive dome shows &amp; STEM fairs|Graduation &amp; milestone ceremonies|Extra-curricular activity logistics">
-            <div class="ces-thumb">
-              <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=700&q=80" alt="Milestone Events &amp; Dome Shows">
-              <span class="ces-badge">Events</span>
-            </div>
-            <div class="ces-info">
-              <div>
-                <h3>Milestone Events &amp; Shows</h3>
-                <p>Memorable dome shows, ceremonies &amp; trips.</p>
+          <div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+            <article class="ces-card h-100" data-detail-card
+              data-img="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=900&q=85&fm=webp"
+              data-tag="School Events"
+              data-title="Milestone Events &amp; Dome Shows"
+              data-desc="Plan and execute polished, memorable school shows, dome shows, graduations, and ceremonies that celebrate school success."
+              data-points="Immersive dome shows &amp; STEM fairs|Graduation &amp; milestone ceremonies|Extra-curricular activity logistics">
+              <div class="ces-thumb">
+                <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=700&q=80&fm=webp" alt="Milestone Events &amp; Dome Shows" loading="lazy" decoding="async">
+                <span class="ces-badge">Events</span>
               </div>
-              <span class="ces-more">View Details →</span>
-            </div>
-          </article>
+              <div class="ces-info">
+                <div>
+                  <span class="ces-lucide" aria-hidden="true"><i data-lucide="sparkles"></i></span>
+                  <h3>Milestone Events &amp; Shows</h3>
+                  <p>Memorable dome shows, ceremonies &amp; trips.</p>
+                </div>
+                <span class="ces-more">View Details →</span>
+              </div>
+            </article>
+          </div>
 
-          <article class="ces-card" data-detail-card
-            data-img="https://images.unsplash.com/photo-1560785496-3c9d27877182?auto=format&fit=crop&w=900&q=85"
-            data-tag="Facilities"
-            data-title="AI-Compliant Facilities Management"
-            data-desc="Enhance school facilities to meet accreditation and MoE standards with modern cleaning and aesthetic campus hygiene."
-            data-points="MoE &amp; accreditation compliance|Modern cleaning &amp; campus hygiene|Preventive facility maintenance">
-            <div class="ces-thumb">
-              <img src="https://images.unsplash.com/photo-1560785496-3c9d27877182?auto=format&fit=crop&w=700&q=80" alt="AI-Compliant Facilities Management">
-              <span class="ces-badge">Facilities</span>
-            </div>
-            <div class="ces-info">
-              <div>
-                <h3>Facilities Management</h3>
-                <p>MoE-compliant standards &amp; campus hygiene.</p>
+          <div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="80">
+            <article class="ces-card h-100" data-detail-card
+              data-img="https://images.unsplash.com/photo-1560785496-3c9d27877182?auto=format&fit=crop&w=900&q=85&fm=webp"
+              data-tag="Facilities"
+              data-title="AI-Compliant Facilities Management"
+              data-desc="Enhance school facilities to meet accreditation and MoE standards with modern cleaning and aesthetic campus hygiene."
+              data-points="MoE &amp; accreditation compliance|Modern cleaning &amp; campus hygiene|Preventive facility maintenance">
+              <div class="ces-thumb">
+                <img src="https://images.unsplash.com/photo-1560785496-3c9d27877182?auto=format&fit=crop&w=700&q=80&fm=webp" alt="AI-Compliant Facilities Management" loading="lazy" decoding="async">
+                <span class="ces-badge">Facilities</span>
               </div>
-              <span class="ces-more">View Details →</span>
-            </div>
-          </article>
+              <div class="ces-info">
+                <div>
+                  <span class="ces-lucide" aria-hidden="true"><i data-lucide="building-2"></i></span>
+                  <h3>Facilities Management</h3>
+                  <p>MoE-compliant standards &amp; campus hygiene.</p>
+                </div>
+                <span class="ces-more">View Details →</span>
+              </div>
+            </article>
+          </div>
 
-          <article class="ces-card" data-detail-card
-            data-img="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=900&q=85"
-            data-tag="Annual Partnership"
-            data-title="Customized Marketing &amp; Year-Round Packages"
-            data-desc="Combine any of our school-operational services and customized marketing events into a seamless year-round partnership package."
-            data-points="Tailored annual service bundles|Admissions &amp; community events|Single-point operational coordination">
-            <div class="ces-thumb">
-              <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=700&q=80" alt="Customized Marketing &amp; Year-Round Packages">
-              <span class="ces-badge">Partnerships</span>
-            </div>
-            <div class="ces-info">
-              <div>
-                <h3>Customized Marketing Events</h3>
-                <p>Seamless year-round partnership packages.</p>
+          <div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="160">
+            <article class="ces-card h-100" data-detail-card
+              data-img="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=900&q=85&fm=webp"
+              data-tag="Annual Partnership"
+              data-title="Customized Marketing &amp; Year-Round Packages"
+              data-desc="Combine any of our school-operational services and customized marketing events into a seamless year-round partnership package."
+              data-points="Tailored annual service bundles|Admissions &amp; community events|Single-point operational coordination">
+              <div class="ces-thumb">
+                <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=700&q=80&fm=webp" alt="Customized Marketing &amp; Year-Round Packages" loading="lazy" decoding="async">
+                <span class="ces-badge">Partnerships</span>
               </div>
-              <span class="ces-more">View Details →</span>
-            </div>
-          </article>
+              <div class="ces-info">
+                <div>
+                  <span class="ces-lucide" aria-hidden="true"><i data-lucide="megaphone"></i></span>
+                  <h3>Customized Marketing Events</h3>
+                  <p>Seamless year-round partnership packages.</p>
+                </div>
+                <span class="ces-more">View Details →</span>
+              </div>
+            </article>
+          </div>
 
-          <article class="ces-card" data-detail-card
-            data-img="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=900&q=85"
-            data-tag="Curriculum &amp; Sourcing"
-            data-title="Teaching Materials &amp; Project Kits"
-            data-desc="Supply high-quality teaching materials, educational toys, and custom-curated experiment kits tailored to IB, American, and national curricula."
-            data-points="Custom experiment &amp; project kits|Educational toys &amp; manipulatives|Bulk institutional sourcing">
-            <div class="ces-thumb">
-              <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=700&q=80" alt="Teaching Materials &amp; Project Kits">
-              <span class="ces-badge">Sourcing</span>
-            </div>
-            <div class="ces-info">
-              <div>
-                <h3>Teaching Materials &amp; Kits</h3>
-                <p>Custom-curated experiment &amp; project kits.</p>
+          <div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="240">
+            <article class="ces-card h-100" data-detail-card
+              data-img="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=900&q=85&fm=webp"
+              data-tag="Curriculum &amp; Sourcing"
+              data-title="Teaching Materials &amp; Project Kits"
+              data-desc="Supply high-quality teaching materials, educational toys, and custom-curated experiment kits tailored to IB, American, and national curricula."
+              data-points="Custom experiment &amp; project kits|Educational toys &amp; manipulatives|Bulk institutional sourcing">
+              <div class="ces-thumb">
+                <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=700&q=80&fm=webp" alt="Teaching Materials &amp; Project Kits" loading="lazy" decoding="async">
+                <span class="ces-badge">Sourcing</span>
               </div>
-              <span class="ces-more">View Details →</span>
-            </div>
-          </article>
+              <div class="ces-info">
+                <div>
+                  <span class="ces-lucide" aria-hidden="true"><i data-lucide="book-open"></i></span>
+                  <h3>Teaching Materials &amp; Kits</h3>
+                  <p>Custom-curated experiment &amp; project kits.</p>
+                </div>
+                <span class="ces-more">View Details →</span>
+              </div>
+            </article>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- AI-Driven Student Transportation Logistics Loop -->
-    <section id="logistics" class="section soft reveal">
+    <section id="logistics" class="section soft">
       <div class="wrap">
-        <div class="section-head">
+        <div class="section-head" data-aos="fade-up">
           <span class="eyebrow">Smart Campus Infrastructure</span>
           <h2>Integrated AI-Driven Student Transportation Logistics</h2>
           <p>Seamless end-to-end safety from morning home pick-up to afternoon dismissal, built for the Saudi school perspective.</p>
         </div>
 
-        <div class="roadmap">
-          <div class="roadmap-card active">
-            <div class="roadmap-num">01</div>
-            <h3>Home Pick-Up (6:00 AM)</h3>
-            <p>Single-tag ID scan via compact on-bus reader with vetted bus attendant verification and parent mobile app alerts.</p>
+        <div class="elevation-board" data-aos="fade-up" data-aos-delay="100">
+          <div class="elevation-title">
+            <span class="eyebrow">✦ Saudi Perspective · End-to-End Loop</span>
+            <h3>Integrated, Seamless AI-Driven Student Transportation Logistics Loop</h3>
           </div>
-          <div class="roadmap-card">
-            <div class="roadmap-num">02</div>
-            <h3>AI Optimized Route</h3>
-            <p>Real-time traffic management and secure AI transport platform ensuring zero confidential data exposure.</p>
+
+          <div class="elevation-grid">
+            <div class="elev-quad q1">
+              <span class="elev-pill">1. Home Pick-Up · 6:00 AM</span>
+              <div class="elev-sub">Compact On-Bus Reader &amp; Vetted Attendant</div>
+              <div class="elev-items">
+                <span class="elev-tag">🏷️ Single-Tag ID Scan</span>
+                <span class="elev-tag">🚌 Bus Entry Reader</span>
+                <span class="elev-tag">📱 Parent Mobile App Alert</span>
+                <span class="elev-tag">🛡️ On-Bus Attendant Only</span>
+              </div>
+            </div>
+
+            <div class="elev-center">
+              <div class="transport-hub">
+                <i data-lucide="bus" style="width:28px;height:28px;color:var(--accent-bright);margin-bottom:6px"></i>
+                <strong>Secure AI Transport Logistics Platform (Saudi Arabia)</strong>
+                <small style="color:#ffffff;font-size:11.5px;display:block">Parent App ↔ Gate Sync ↔ School Security Center</small>
+                <ul>
+                  <li>✓ Identifies gender, nationality &amp; school</li>
+                  <li>✓ Zero confidential data exposure</li>
+                  <li>✓ Real-time parent alerts &amp; bus tracking</li>
+                  <li>✓ Staffed by vetted cadres</li>
+                  <li>✓ Uninterrupted traffic flow</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="elev-quad q2">
+              <span class="elev-pill">2. Campus Day · 7:30 AM – 1:15 PM</span>
+              <div class="elev-sub">School Arrival &amp; AI Campus Security</div>
+              <div class="elev-items">
+                <span class="elev-tag">🏫 School Arrival Reader</span>
+                <span class="elev-tag">🔐 Attendant &amp; Gate Verification</span>
+                <span class="elev-tag">🔄 Student Database Sync</span>
+                <span class="elev-tag">📦 Educational Supplies &amp; Kits</span>
+              </div>
+            </div>
+
+            <div class="elev-quad q4">
+              <span class="elev-pill">4. Home Drop-Off · 1:30 – 2:45 PM</span>
+              <div class="elev-sub">AI Optimized Route &amp; Traffic Management</div>
+              <div class="elev-items">
+                <span class="elev-tag">🗺️ AI Optimized Route</span>
+                <span class="elev-tag">🏠 Bus Drop-Off Point Reader</span>
+                <span class="elev-tag">🏷️ Single-Tag ID Confirmation</span>
+                <span class="elev-tag">📲 Live Arrival Notification</span>
+              </div>
+            </div>
+
+            <div class="elev-quad q3">
+              <span class="elev-pill">3. Dismissal · 1:15 – 2:45 PM</span>
+              <div class="elev-sub">Afternoon Route &amp; Traffic Logistics</div>
+              <div class="elev-items">
+                <span class="elev-tag">🚪 School Gate Reader</span>
+                <span class="elev-tag">🚗 Self-Parent Pick-Up Zone</span>
+                <span class="elev-tag">🛣️ Dedicated Lane Management</span>
+                <span class="elev-tag">⚡ Uninterrupted Traffic Flow</span>
+              </div>
+            </div>
           </div>
-          <div class="roadmap-card">
-            <div class="roadmap-num">03</div>
-            <h3>Campus Day (7:30 AM – 1:15 PM)</h3>
-            <p>School arrival reader, gate verification, and data sync with the school student database &amp; AI campus security center.</p>
+
+          <div class="transport-pillars">
+            <div class="transport-pill">📱 Real-Time Parent Mobile App</div>
+            <div class="transport-pill">🔒 Zero Confidential Data Exposure</div>
+            <div class="transport-pill">🏛️ School Student Database &amp; Security Center</div>
           </div>
-          <div class="roadmap-card">
-            <div class="roadmap-num">04</div>
-            <h3>Dismissal &amp; Drop-Off</h3>
-            <p>Dedicated self-parent pick-up lane and afternoon bus drop-off reader (1:30 PM – 2:45 PM) for uninterrupted traffic flow.</p>
+        </div>
+
+        <div class="row g-4 mt-2" data-aos="fade-up" data-aos-delay="150">
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="roadmap-card active h-100">
+              <div class="roadmap-num">01</div>
+              <h3>Home Pick-Up (6:00 AM)</h3>
+              <p>Single-tag ID scan via compact on-bus reader with vetted bus attendant verification and parent mobile app alerts.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="roadmap-card h-100">
+              <div class="roadmap-num">02</div>
+              <h3>AI Optimized Route</h3>
+              <p>Real-time traffic management and secure AI transport platform ensuring zero confidential data exposure.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="roadmap-card h-100">
+              <div class="roadmap-num">03</div>
+              <h3>Campus Day (7:30 AM – 1:15 PM)</h3>
+              <p>School arrival reader, gate verification, and data sync with the school student database &amp; AI campus security center.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="roadmap-card h-100">
+              <div class="roadmap-num">04</div>
+              <h3>Dismissal &amp; Drop-Off</h3>
+              <p>Dedicated self-parent pick-up lane and afternoon bus drop-off reader (1:30 PM – 2:45 PM) for uninterrupted traffic flow.</p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section reveal">
+    <section class="section" data-aos="fade-up">
       <div class="wrap cta">
         <div>
           <h2>Looking for a tailored school operations package?</h2>
           <p>Combine consulting, staffing, AI labs, and campus support under one roof.</p>
         </div>
-        <a class="btn" href="contact.html">Book a Consultation →</a>
+        <a class="btn" href="contact.html#consultation-form">Book a Consultation →</a>
       </div>
     </section>
   </main>
@@ -324,7 +435,7 @@
         <h2 id="modal-title" data-modal-title style="color:var(--primary);margin:6px 0 12px;font-size:26px"></h2>
         <p class="muted" data-modal-desc></p>
         <ul class="checks" data-modal-list></ul>
-        <a class="btn primary" href="contact.html">Book a Consultation →</a>
+        <a class="btn primary" href="contact.html#consultation-form">Book a Consultation →</a>
       </div>
     </div>
   </div>
@@ -343,23 +454,23 @@
         <div>
           <h4>Explore</h4>
           <a href="index.html">Home</a>
-          <a href="about.html">Our Approach</a>
+          <a href="about.html">About &amp; Approach</a>
           <a href="services.html">Services</a>
-          <a href="steam.html">BIS Academy</a>
-          <a href="contact.html">Contact Us</a>
+          <a href="steam.html">Courses &amp; Store</a>
+          <a href="contact.html">Free Consultation</a>
         </div>
         <div>
           <h4>Our Focus</h4>
-          <a href="services.html">AI &amp; Robotics Consulting</a>
-          <a href="services.html">Facilities &amp; Campus Ops</a>
-          <a href="steam.html">BIS Learning Hub</a>
-          <a href="contact.html">Free Assessment</a>
+          <a href="services.html#catalogue">AI &amp; Robotics Consulting</a>
+          <a href="services.html#logistics">Facilities &amp; Transport</a>
+          <a href="steam.html">BIS Academy</a>
+          <a href="contact.html#consultation-form">Free Assessment</a>
         </div>
         <div>
           <h4>Contact</h4>
           <p>Eastern Region<br>Kingdom of Saudi Arabia</p>
           <p>www.brilliant-global.com.sa</p>
-          <a href="contact.html">Book a Consultation →</a>
+          <a href="contact.html#consultation-form">Book a Consultation →</a>
         </div>
       </div>
       <div class="copyright">
@@ -368,5 +479,13 @@
       </div>
     </div>
   </footer>
+
+  <!-- AOS & Lucide Initialization -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    AOS.init({ duration: 650, once: true, offset: 50 });
+    lucide.createIcons();
+  </script>
 </body>
 </html>

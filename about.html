@@ -3,12 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Our Approach — Brilliant International Solutions (BIS), Eastern Region, Saudi Arabia.">
-  <title>Our Approach | Brilliant International Solutions</title>
+  <meta name="description" content="About Brilliant International Solutions (BIS) — Transforming educational vision into institutional excellence.">
+  <title>About Us | Brilliant International Solutions</title>
+  <!-- Bootstrap 5 Grid -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap-grid.min.css">
+  <!-- AOS Scroll Animations -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
   <link rel="stylesheet" href="assets/style.css">
   <script defer src="assets/app.js"></script>
 </head>
-<body>
+<body class="page-about">
   <div class="topbar">
     <div class="wrap">
       <span><span class="dot"></span> Eastern Region, Saudi Arabia · www.brilliant-global.com.sa</span>
@@ -23,22 +27,22 @@
           <span class="brandmark">✦</span>
           <span>BRILLIANT<small>INTERNATIONAL SOLUTIONS</small></span>
         </a>
-        <nav class="links">
+        <nav class="links" aria-label="Main navigation">
           <a href="index.html">Home</a>
           <div class="nav-item">
-            <a class="active" href="about.html">About &amp; Approach ▾</a>
+            <a class="active" href="about.html">About Us ▾</a>
             <div class="nav-dropdown mega">
-              <a class="mega-item" href="about.html">
-                <span class="ico3d">🎯</span>
-                <span><strong>Our Mission &amp; Approach</strong><small>Vision, SLT alignment &amp; school excellence</small></span>
+              <a class="mega-item" href="about.html#company">
+                <span class="ico3d"><i data-lucide="building-2" style="width:18px;height:18px"></i></span>
+                <span><strong>About BIS</strong><small>Our philosophy &amp; institutional mission</small></span>
               </a>
-              <a class="mega-item" href="index.html#why-bis">
-                <span class="ico3d">✦</span>
-                <span><strong>Why BIS (B-I-S Factors)</strong><small>Impact, bespoke roadmaps &amp; ecosystem</small></span>
+              <a class="mega-item" href="about.html#why-bis">
+                <span class="ico3d"><i data-lucide="award" style="width:18px;height:18px"></i></span>
+                <span><strong>Why Choose BIS</strong><small>Bespoke, Innovative &amp; Sustainable</small></span>
               </a>
               <a class="mega-item" href="about.html#methodology">
-                <span class="ico3d">🔄</span>
-                <span><strong>4-Stage Methodology</strong><small>BIS Elevation collaborative consulting cycle</small></span>
+                <span class="ico3d"><i data-lucide="git-branch" style="width:18px;height:18px"></i></span>
+                <span><strong>BIS Elevation Methodology</strong><small>Our 4-stage consulting cycle</small></span>
               </a>
             </div>
           </div>
@@ -46,19 +50,19 @@
             <a href="services.html">Services ▾</a>
             <div class="nav-dropdown mega mega-wide">
               <a class="mega-item" href="services.html#catalogue">
-                <span class="ico3d">🤖</span>
+                <span class="ico3d"><i data-lucide="cpu" style="width:18px;height:18px"></i></span>
                 <span><strong>AI &amp; Robotics Consulting</strong><small>Curriculum, budget &amp; smart lab alignment</small></span>
               </a>
               <a class="mega-item" href="services.html#catalogue">
-                <span class="ico3d">🏛️</span>
+                <span class="ico3d"><i data-lucide="shield-check" style="width:18px;height:18px"></i></span>
                 <span><strong>Facilities Management</strong><small>MoE standards, hygiene &amp; campus care</small></span>
               </a>
               <a class="mega-item" href="services.html#catalogue">
-                <span class="ico3d">👥</span>
+                <span class="ico3d"><i data-lucide="users" style="width:18px;height:18px"></i></span>
                 <span><strong>Staffing &amp; Campus Ops</strong><small>Vetted cadres, supplies &amp; milestone events</small></span>
               </a>
               <a class="mega-item" href="services.html#logistics">
-                <span class="ico3d">🚌</span>
+                <span class="ico3d"><i data-lucide="bus" style="width:18px;height:18px"></i></span>
                 <span><strong>AI Student Transportation</strong><small>Integrated bus tracking &amp; gate safety loop</small></span>
               </a>
             </div>
@@ -67,161 +71,306 @@
             <a href="steam.html">Courses &amp; Store ▾</a>
             <div class="nav-dropdown mega">
               <a class="mega-item" href="steam.html">
-                <span class="ico3d">💻</span>
+                <span class="ico3d"><i data-lucide="laptop" style="width:18px;height:18px"></i></span>
                 <span><strong>BIS Academy (LMS)</strong><small>AI courses, robotics lab &amp; prompting</small></span>
               </a>
               <a class="mega-item" href="steam.html#store">
-                <span class="ico3d">📚</span>
+                <span class="ico3d"><i data-lucide="book-open" style="width:18px;height:18px"></i></span>
                 <span><strong>Book Library &amp; Store</strong><small>Textbooks, guides &amp; bulk school orders</small></span>
               </a>
             </div>
           </div>
           <a href="contact.html">Free Consultation</a>
         </nav>
-        <a class="btn" href="contact.html#consultation-form">Free Assessment →</a>
+        <a class="btn" href="contact.html#consultation-form">Schedule Consultation →</a>
         <button class="menu" aria-label="Open menu" onclick="document.querySelector('.mobile-nav').classList.toggle('open')">☰</button>
       </div>
-      <nav class="mobile-nav">
+      <nav class="mobile-nav" aria-label="Mobile navigation">
         <a href="index.html">Home</a>
-        <a class="active" href="about.html">About &amp; Approach</a>
+        <a class="active" href="about.html">About Us</a>
         <a href="services.html">Services</a>
         <a href="steam.html">Courses &amp; Store</a>
-        <a href="contact.html#consultation-form">Free Consultation &amp; Assessment</a>
+        <a href="contact.html#consultation-form">Free Consultation</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="pagehero">
+    <!-- 01. Premium About Hero -->
+    <section class="about-hero-split">
       <div class="wrap">
-        <div class="crumb">Home / Our Approach</div>
-        <span class="eyebrow">✦ Agile Consulting for Educational Institutions</span>
-        <h1>Our Approach &amp; Mission</h1>
-        <p>Bridging the gap between educational vision and daily operation through collaborative, action-focused consulting.</p>
-      </div>
-    </section>
-
-    <!-- Our Mission -->
-    <section class="section reveal">
-      <div class="wrap split">
-        <div class="photo school"></div>
-        <div>
-          <span class="eyebrow">Our Mission</span>
-          <h2 style="font-size:clamp(28px,3.4vw,36px);color:var(--primary);line-height:1.2;margin:10px 0 14px">Action-Focused, Sustainable School Excellence</h2>
-          <p class="muted">To bridge the gap between educational vision and daily operation by providing schools and SLT with action-focused, innovative, and sustainable solutions that drive operational excellence.</p>
-          <p class="muted" style="margin-top:10px">We do not simply hand over a report and walk away. Our consulting methodology—<strong>BIS Elevation</strong>—follows a collaborative, four-stage cycle built around your leadership team, educators, and learners.</p>
-          <a class="btn primary" style="margin-top:14px" href="contact.html">Schedule a Discovery Call →</a>
+        <div class="row g-5 align-items-center">
+          <div class="col-12 col-lg-6" data-aos="fade-right">
+            <span class="about-hero-label">ABOUT BRILLIANT INTERNATIONAL SOLUTIONS</span>
+            <h1>Transforming Educational Vision Into Institutional Excellence.</h1>
+            <p>Supporting schools and senior leadership teams across Saudi Arabia through strategic consulting, AI-driven innovation, and operational excellence.</p>
+            <div class="actions">
+              <a class="btn" href="#expertise">Our Expertise →</a>
+              <a class="btn outline-gold" href="#methodology">Meet Our Approach</a>
+            </div>
+          </div>
+          <div class="col-12 col-lg-6" data-aos="fade-left">
+            <div class="about-hero-frame">
+              <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1000&q=85&fm=webp" alt="Modern international school campus architecture" loading="eager">
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- BIS Elevation: 4-Stage Cycle -->
-    <section id="methodology" class="section soft reveal">
+    <!-- 02. About Brilliant International Solutions -->
+    <section id="company" class="section" style="background:#ffffff">
       <div class="wrap">
-        <div class="section-head">
+        <div class="row g-5 align-items-center">
+          <div class="col-12 col-lg-6" data-aos="fade-up">
+            <div class="gold-accent-line"></div>
+            <span class="eyebrow">Who We Are</span>
+            <h2 style="margin-top:8px">Beyond Education. Building Better Institutions.</h2>
+            <p class="muted">At Brilliant International Solutions (BIS), we believe that thriving schools are built on intentional strategy, empowered educators, and modern infrastructure.</p>
+            <p class="muted" style="margin-top:12px">With the rise of AI-enabled education, forward-thinking schools are adopting specialized SOPs for operational excellence, smart-classroom systems, and ethically driven knowledge-data management. We move beyond one-size-fits-all templates to deliver tailored consulting, staffing, facilities support, and learning ecosystems built around your institution’s exact goals.</p>
+            <a class="btn" style="margin-top:16px" href="contact.html#consultation-form">Partner With BIS →</a>
+          </div>
+          <div class="col-12 col-lg-6" data-aos="fade-up" data-aos-delay="120">
+            <div class="about-photo-frame">
+              <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=85&fm=webp" alt="Education leadership collaboration" loading="lazy" decoding="async">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. Mission, Vision & Values -->
+    <section class="section soft">
+      <div class="wrap">
+        <div class="section-head" data-aos="fade-up">
+          <span class="eyebrow">Our Foundation</span>
+          <h2>Mission, Vision &amp; Values</h2>
+          <p>The core principles guiding every institutional partnership we build.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-4" data-aos="fade-up" data-aos-delay="0">
+            <div class="mvv-card">
+              <span class="mvv-icon" aria-hidden="true"><i data-lucide="target"></i></span>
+              <h3>Our Mission</h3>
+              <p class="muted">Deliver sustainable, measurable improvements in school performance by bridging educational vision and daily campus operations.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="mvv-card">
+              <span class="mvv-icon" aria-hidden="true"><i data-lucide="compass"></i></span>
+              <h3>Our Vision</h3>
+              <p class="muted">Empower educational institutions to become future-ready leaders equipped with modern pedagogy, AI readiness, and strong governance.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="mvv-card">
+              <span class="mvv-icon" aria-hidden="true"><i data-lucide="shield-check"></i></span>
+              <h3>Our Values</h3>
+              <p class="muted">Integrity, innovation, collaboration, and excellence—embedded across every classroom, leadership team, and operational workflow.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. Why Choose BIS – B-I-S Factors -->
+    <section id="why-bis" class="navy-section">
+      <div class="wrap">
+        <div class="section-head" data-aos="fade-up">
+          <span class="eyebrow">Why Choose BIS</span>
+          <h2>The B-I-S Advantage</h2>
+          <p>Three pillars that set Brilliant International Solutions apart for schools and leadership teams.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-4" data-aos="fade-up" data-aos-delay="0">
+            <div class="bis-feature-card">
+              <span class="bis-letter">B</span>
+              <h3>B – Bespoke Solutions</h3>
+              <p>Customized strategies crafted around your school’s curriculum, culture, and institutional priorities—never generic templates.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="bis-feature-card">
+              <span class="bis-letter">I</span>
+              <h3>I – Innovation</h3>
+              <p>AI integration, robotics labs, smart-campus logistics, and modern educational technology designed for measurable classroom impact.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="bis-feature-card">
+              <span class="bis-letter">S</span>
+              <h3>S – Sustainable Success</h3>
+              <p>Long-term operational improvement, resource optimization, and educator capability building under one holistic ecosystem.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. BIS Elevation Methodology (Ordered 01 -> 02 -> 03 -> 04) -->
+    <section id="methodology" class="section soft">
+      <div class="wrap">
+        <div class="section-head" data-aos="fade-up">
           <span class="eyebrow">BIS Elevation Methodology</span>
-          <h2>Our Approach to Work</h2>
-          <p>We do not simply hand over a report and walk away. Our consulting methodology follows a collaborative, four-stage cycle.</p>
+          <h2>Our Four-Stage Consulting Cycle</h2>
+          <p>We do not simply hand over a report and walk away. Our specialists partner with your team from diagnosis through continuous improvement.</p>
         </div>
 
-        <div class="elevation-board">
-          <div class="elevation-title">
-            <span class="eyebrow">✦ BIS Elevation</span>
-            <h3>Our Approach to Work: Agile Consulting for Educational Institutions</h3>
+        <div class="timeline">
+          <div class="timeline-step" data-aos="fade-up" data-aos-delay="0">
+            <div class="timeline-num">01</div>
+            <h3>01 – Engage &amp; Evaluate</h3>
+            <p>Understand institutional needs, audit workflows, and identify high-impact opportunities.</p>
           </div>
-
-          <div class="elevation-grid">
-            <div class="elev-quad q1">
-              <span class="elev-pill">1. Engage &amp; Diagnostic Evaluation</span>
-              <div class="elev-sub">Audit &amp; Identify Opportunities</div>
-              <div class="elev-items">
-                <span class="elev-tag">🤖 AI Agents &amp; Workflows</span>
-                <span class="elev-tag">📊 Revenue &amp; Costs</span>
-                <span class="elev-tag">🛡️ Compliance Standing</span>
-                <span class="elev-tag">🔍 Performance Audit</span>
-              </div>
-            </div>
-
-            <div class="elev-center">
-              <div class="elev-ring">
-                <div class="elev-ring-inner">
-                  <strong>BIS Elevation Methodology</strong>
-                  <small>Collaborative Consulting Cycle</small>
-                </div>
-              </div>
-            </div>
-
-            <div class="elev-quad q2">
-              <span class="elev-pill">2. Tailored Blueprinting</span>
-              <div class="elev-sub">Customized Plan &amp; Strategy Design</div>
-              <div class="elev-items">
-                <span class="elev-tag">👥 Leadership Alignment</span>
-                <span class="elev-tag">🗺️ Milestones &amp; Roadmap</span>
-                <span class="elev-tag">📋 Customized Action Plan</span>
-                <span class="elev-tag">🌐 Local &amp; International Standards</span>
-              </div>
-            </div>
-
-            <div class="elev-quad q4">
-              <span class="elev-pill">4. Continuous Measurement</span>
-              <div class="elev-sub">Performance Analytics, Reviews &amp; Sustained Growth</div>
-              <div class="elev-items">
-                <span class="elev-tag">📈 Performance Analytics</span>
-                <span class="elev-tag">🏛️ Institutional Review</span>
-                <span class="elev-tag">🔄 Feedback &amp; Refinement</span>
-                <span class="elev-tag">🚀 Sustained Growth</span>
-              </div>
-            </div>
-
-            <div class="elev-quad q3">
-              <span class="elev-pill">3. Hands-On Implementation</span>
-              <div class="elev-sub">Specialists Work Alongside Staff &amp; Deploy Resources</div>
-              <div class="elev-items">
-                <span class="elev-tag">⚙️ Standardize Operations</span>
-                <span class="elev-tag">💻 EdTech Training</span>
-                <span class="elev-tag">📦 Deploy Resources</span>
-                <span class="elev-tag">🤝 Side-by-Side Team Support</span>
-              </div>
-            </div>
+          <div class="timeline-step" data-aos="fade-up" data-aos-delay="100">
+            <div class="timeline-num">02</div>
+            <h3>02 – Strategize &amp; Blueprint</h3>
+            <p>Develop a customized institutional roadmap aligned with local and international standards.</p>
           </div>
-        </div>
-
-        <div class="roadmap">
-          <div class="roadmap-card active">
-            <div class="roadmap-num">01</div>
-            <h3>Engage &amp; Diagnostic Evaluation</h3>
-            <p>We audit your current performance, operational workflows, revenue, costs, and compliance standing to identify high-impact opportunities.</p>
+          <div class="timeline-step" data-aos="fade-up" data-aos-delay="200">
+            <div class="timeline-num">03</div>
+            <h3>03 – Implement &amp; Transform</h3>
+            <p>Work alongside school teams to execute improvements, train staff, and deploy resources.</p>
           </div>
-          <div class="roadmap-card">
-            <div class="roadmap-num">02</div>
-            <h3>Tailored Blueprinting</h3>
-            <p>Together with your leadership team, we design a customized action plan aligned with local, national, or international standards.</p>
-          </div>
-          <div class="roadmap-card">
-            <div class="roadmap-num">03</div>
-            <h3>Hands-On Implementation</h3>
-            <p>From standardizing operations and guiding your team to deploying resources effectively and training on EdTech, our specialists work alongside your staff.</p>
-          </div>
-          <div class="roadmap-card">
-            <div class="roadmap-num">04</div>
-            <h3>Continuous Measurement</h3>
-            <p>Using performance analytics and institutional reviews, we refine strategies to guarantee sustained growth.</p>
+          <div class="timeline-step" data-aos="fade-up" data-aos-delay="300">
+            <div class="timeline-num">04</div>
+            <h3>04 – Measure &amp; Evolve</h3>
+            <p>Monitor outcomes through analytics and reviews to support sustained institutional improvement.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section reveal">
-      <div class="wrap cta">
-        <div>
-          <h2>Ready to elevate your school’s operational excellence?</h2>
-          <p>Connect with our consulting specialists for a tailored institutional roadmap.</p>
+    <!-- 06. Our Expertise & Capabilities -->
+    <section id="expertise" class="section" style="background:#ffffff">
+      <div class="wrap">
+        <div class="section-head" data-aos="fade-up">
+          <span class="eyebrow">Our Expertise &amp; Capabilities</span>
+          <h2>Integrated Solutions Under One Roof</h2>
+          <p>Explore how BIS supports academic strategy, campus operations, and digital learning.</p>
         </div>
-        <a class="btn" href="contact.html">Book a Consultation →</a>
+
+        <div class="row g-4">
+          <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+            <article class="cap-card">
+              <div class="cap-thumb">
+                <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=700&q=80&fm=webp" alt="Education Strategy & Leadership" loading="lazy" decoding="async">
+              </div>
+              <div class="cap-body">
+                <h3>Education Strategy &amp; Leadership</h3>
+                <p>Advisory for school boards and SLT on governance, academic roadmaps, and institutional readiness.</p>
+                <a class="cap-link" href="services.html#catalogue">Explore Strategy →</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="80">
+            <article class="cap-card">
+              <div class="cap-thumb">
+                <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=700&q=80&fm=webp" alt="AI & Robotics Integration" loading="lazy" decoding="async">
+              </div>
+              <div class="cap-body">
+                <h3>AI &amp; Robotics Integration</h3>
+                <p>Turnkey AI curricula, experimental robotics labs, and smart-classroom integration for modern learners.</p>
+                <a class="cap-link" href="services.html#catalogue">Explore AI &amp; Robotics →</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="160">
+            <article class="cap-card">
+              <div class="cap-thumb">
+                <img src="https://images.unsplash.com/photo-1560785496-3c9d27877182?auto=format&fit=crop&w=700&q=80&fm=webp" alt="School Operations & Facilities" loading="lazy" decoding="async">
+              </div>
+              <div class="cap-body">
+                <h3>School Operations &amp; Facilities</h3>
+                <p>MoE-compliant facilities management, campus hygiene, and streamlined daily operational workflows.</p>
+                <a class="cap-link" href="services.html#catalogue">Explore Operations →</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+            <article class="cap-card">
+              <div class="cap-thumb">
+                <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=700&q=80&fm=webp" alt="Staffing & Campus Management" loading="lazy" decoding="async">
+              </div>
+              <div class="cap-body">
+                <h3>Staffing &amp; Campus Management</h3>
+                <p>Vetted educational cadres, specialized staffing, and year-round campus event &amp; resource support.</p>
+                <a class="cap-link" href="services.html#catalogue">Explore Staffing →</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="80">
+            <article class="cap-card">
+              <div class="cap-thumb">
+                <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=80&fm=webp" alt="Student Transportation" loading="lazy" decoding="async">
+              </div>
+              <div class="cap-body">
+                <h3>Student Transportation</h3>
+                <p>Integrated AI-driven bus tracking, single-tag ID readers, and real-time parent safety alerts.</p>
+                <a class="cap-link" href="services.html#logistics">Explore Transport Loop →</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4" data-aos="fade-up" data-aos-delay="160">
+            <article class="cap-card">
+              <div class="cap-thumb">
+                <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=700&q=80&fm=webp" alt="Digital Learning & LMS" loading="lazy" decoding="async">
+              </div>
+              <div class="cap-body">
+                <h3>Digital Learning &amp; LMS</h3>
+                <p>BIS Academy online courses, AI assessments, curated literature, and educational store resources.</p>
+                <a class="cap-link" href="steam.html">Explore BIS Academy →</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07. Our Commitment to Excellence -->
+    <section class="section soft">
+      <div class="wrap">
+        <div class="row g-5 align-items-center">
+          <div class="col-12 col-lg-6" data-aos="fade-right">
+            <div class="about-photo-frame">
+              <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=1000&q=85&fm=webp" alt="Educators and school leaders collaborating" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <div class="col-12 col-lg-6" data-aos="fade-left">
+            <div class="gold-accent-line"></div>
+            <span class="eyebrow">Our Commitment to Excellence</span>
+            <h2 style="margin-top:8px">Your Vision. Our Expertise. Shared Success.</h2>
+            <p class="muted">True institutional transformation happens through people—principals, academic coordinators, teachers, and operational staff working in alignment.</p>
+            <p class="muted" style="margin-top:10px">We sit at the table with your leadership and educators to co-design practical, culturally grounded solutions that elevate both student outcomes and daily school efficiency.</p>
+            <ul class="checks">
+              <li>Collaborative workshops with school leadership teams</li>
+              <li>Side-by-side coaching for teachers and coordinators</li>
+              <li>Transparent progress reviews and measurable milestones</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08. Consultation CTA -->
+    <section class="full-navy-cta">
+      <div class="wrap" data-aos="fade-up">
+        <span class="about-hero-label">TAKE THE NEXT STEP</span>
+        <h2>Let's Shape the Future of Your Institution.</h2>
+        <p>Partner with BIS to create a smarter, stronger and more sustainable educational environment.</p>
+        <a class="btn" href="contact.html#consultation-form">Schedule a Consultation →</a>
       </div>
     </section>
   </main>
 
+  <!-- 09. Premium Footer -->
   <footer class="footer">
     <div class="wrap">
       <div class="footgrid">
@@ -236,23 +385,23 @@
         <div>
           <h4>Explore</h4>
           <a href="index.html">Home</a>
-          <a href="about.html">Our Approach</a>
+          <a href="about.html">About Us</a>
           <a href="services.html">Services</a>
-          <a href="steam.html">BIS Academy</a>
-          <a href="contact.html">Contact Us</a>
+          <a href="steam.html">Courses &amp; Store</a>
+          <a href="contact.html">Free Consultation</a>
         </div>
         <div>
           <h4>Our Focus</h4>
-          <a href="services.html">AI &amp; Robotics Consulting</a>
-          <a href="services.html">Facilities &amp; Campus Ops</a>
-          <a href="steam.html">BIS Learning Hub</a>
-          <a href="contact.html">Free Assessment</a>
+          <a href="services.html#catalogue">AI &amp; Robotics Consulting</a>
+          <a href="services.html#logistics">Facilities &amp; Transport</a>
+          <a href="steam.html">BIS Academy</a>
+          <a href="contact.html#consultation-form">Free Assessment</a>
         </div>
         <div>
           <h4>Contact</h4>
           <p>Eastern Region<br>Kingdom of Saudi Arabia</p>
           <p>www.brilliant-global.com.sa</p>
-          <a href="contact.html">Book a Consultation →</a>
+          <a href="contact.html#consultation-form">Schedule a Consultation →</a>
         </div>
       </div>
       <div class="copyright">
@@ -261,5 +410,13 @@
       </div>
     </div>
   </footer>
+
+  <!-- AOS & Lucide Initialization -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    AOS.init({ duration: 650, once: true, offset: 50 });
+    lucide.createIcons();
+  </script>
 </body>
 </html>

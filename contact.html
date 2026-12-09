@@ -3,8 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Free Consultation & Contact — Brilliant International Solutions (BIS), Eastern Region, Saudi Arabia.">
-  <title>Free Consultation &amp; Contact | Brilliant International Solutions</title>
+  <meta name="description" content="Contact Brilliant International Solutions — Connect with our education experts in Eastern Region, Saudi Arabia.">
+  <title>Contact Us | Brilliant International Solutions</title>
+  <!-- Bootstrap 5 Grid -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap-grid.min.css">
+  <!-- AOS Scroll Animations -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
   <link rel="stylesheet" href="assets/style.css">
   <script defer src="assets/app.js"></script>
 </head>
@@ -23,21 +27,21 @@
           <span class="brandmark">✦</span>
           <span>BRILLIANT<small>INTERNATIONAL SOLUTIONS</small></span>
         </a>
-        <nav class="links">
+        <nav class="links" aria-label="Main navigation">
           <a href="index.html">Home</a>
           <div class="nav-item">
             <a href="about.html">About &amp; Approach ▾</a>
             <div class="nav-dropdown mega">
               <a class="mega-item" href="about.html">
-                <span class="ico3d">🎯</span>
+                <span class="ico3d"><i data-lucide="building-2" style="width:18px;height:18px"></i></span>
                 <span><strong>Our Mission &amp; Approach</strong><small>Vision, SLT alignment &amp; school excellence</small></span>
               </a>
-              <a class="mega-item" href="index.html#why-bis">
-                <span class="ico3d">✦</span>
-                <span><strong>Why BIS (B-I-S Factors)</strong><small>Impact, bespoke roadmaps &amp; ecosystem</small></span>
+              <a class="mega-item" href="about.html#why-bis">
+                <span class="ico3d"><i data-lucide="award" style="width:18px;height:18px"></i></span>
+                <span><strong>Why BIS (B-I-S Factors)</strong><small>Bespoke, Innovative &amp; Sustainable</small></span>
               </a>
               <a class="mega-item" href="about.html#methodology">
-                <span class="ico3d">🔄</span>
+                <span class="ico3d"><i data-lucide="git-branch" style="width:18px;height:18px"></i></span>
                 <span><strong>4-Stage Methodology</strong><small>BIS Elevation collaborative consulting cycle</small></span>
               </a>
             </div>
@@ -46,19 +50,19 @@
             <a href="services.html">Services ▾</a>
             <div class="nav-dropdown mega mega-wide">
               <a class="mega-item" href="services.html#catalogue">
-                <span class="ico3d">🤖</span>
+                <span class="ico3d"><i data-lucide="cpu" style="width:18px;height:18px"></i></span>
                 <span><strong>AI &amp; Robotics Consulting</strong><small>Curriculum, budget &amp; smart lab alignment</small></span>
               </a>
               <a class="mega-item" href="services.html#catalogue">
-                <span class="ico3d">🏛️</span>
+                <span class="ico3d"><i data-lucide="shield-check" style="width:18px;height:18px"></i></span>
                 <span><strong>Facilities Management</strong><small>MoE standards, hygiene &amp; campus care</small></span>
               </a>
               <a class="mega-item" href="services.html#catalogue">
-                <span class="ico3d">👥</span>
+                <span class="ico3d"><i data-lucide="users" style="width:18px;height:18px"></i></span>
                 <span><strong>Staffing &amp; Campus Ops</strong><small>Vetted cadres, supplies &amp; milestone events</small></span>
               </a>
               <a class="mega-item" href="services.html#logistics">
-                <span class="ico3d">🚌</span>
+                <span class="ico3d"><i data-lucide="bus" style="width:18px;height:18px"></i></span>
                 <span><strong>AI Student Transportation</strong><small>Integrated bus tracking &amp; gate safety loop</small></span>
               </a>
             </div>
@@ -67,172 +71,316 @@
             <a href="steam.html">Courses &amp; Store ▾</a>
             <div class="nav-dropdown mega">
               <a class="mega-item" href="steam.html">
-                <span class="ico3d">💻</span>
+                <span class="ico3d"><i data-lucide="laptop" style="width:18px;height:18px"></i></span>
                 <span><strong>BIS Academy (LMS)</strong><small>AI courses, robotics lab &amp; prompting</small></span>
               </a>
               <a class="mega-item" href="steam.html#store">
-                <span class="ico3d">📚</span>
+                <span class="ico3d"><i data-lucide="book-open" style="width:18px;height:18px"></i></span>
                 <span><strong>Book Library &amp; Store</strong><small>Textbooks, guides &amp; bulk school orders</small></span>
               </a>
             </div>
           </div>
-          <a class="active" href="contact.html">Free Consultation</a>
+          <a class="active" href="contact.html">Contact Us</a>
         </nav>
-        <a class="btn" href="contact.html#consultation-form">Free Assessment →</a>
+        <a class="btn" href="#consultation-form">Book Consultation →</a>
         <button class="menu" aria-label="Open menu" onclick="document.querySelector('.mobile-nav').classList.toggle('open')">☰</button>
       </div>
-      <nav class="mobile-nav">
+      <nav class="mobile-nav" aria-label="Mobile navigation">
         <a href="index.html">Home</a>
         <a href="about.html">About &amp; Approach</a>
         <a href="services.html">Services</a>
         <a href="steam.html">Courses &amp; Store</a>
-        <a class="active" href="contact.html#consultation-form">Free Consultation &amp; Assessment</a>
+        <a class="active" href="contact.html">Contact Us</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="pagehero">
-      <div class="wrap">
-        <div class="crumb">Home / Free Consultation &amp; Contact</div>
-        <span class="eyebrow">✦ Claim Your Complimentary Assessment</span>
-        <h1>Not Sure Where to Start? Talk to Our Experts.</h1>
-        <p>Whether you are a school administrator looking to overhaul your AI-robotic curriculum, a parent seeking the right academic path for your child, or a learner choosing a training program, our specialists are ready to guide you.</p>
-      </div>
-    </section>
-
-    <!-- Complimentary Assessment Options -->
-    <section class="section soft reveal">
-      <div class="wrap">
-        <div class="section-head">
-          <span class="eyebrow">Claim Your Complimentary Assessment</span>
-          <h2>Choose Your Assessment Path</h2>
-          <p>Select the pathway tailored to your institution or personal learning goals.</p>
-        </div>
-        <div class="grid two">
-          <div class="card">
-            <div class="ico">🏫</div>
-            <h3>For Schools</h3>
-            <p style="margin-bottom:18px">Request a no-obligation discovery call and AI-institutional needs assessment to map out your AI-readiness or operational challenges.</p>
-            <a class="btn primary" href="#consultation-form">Download Assessment Guide / Request Call →</a>
-          </div>
-          <div class="card">
-            <div class="ico">🎓</div>
-            <h3>For Learners &amp; Parents</h3>
-            <p style="margin-bottom:18px">Enjoy a free consultation and skill evaluation to match you with the ideal course, robotics lab, or study materials.</p>
-            <a class="btn" href="#consultation-form">Open Request Form →</a>
-          </div>
+    <!-- Hero -->
+    <section class="pagehero contact-hero-navy">
+      <div class="wrap" data-aos="fade-up">
+        <div class="crumb">Home / Contact Us</div>
+        <div class="gold-accent-line"></div>
+        <span class="eyebrow">✦ Connect With Our Specialists</span>
+        <h1>Let's Build a Better Future for Education.</h1>
+        <p>Connect with our education experts to explore innovative solutions, institutional development, AI integration and learning opportunities.</p>
+        <div class="actions" style="margin-top:26px">
+          <a class="btn" href="#consultation-form">Book a Free Consultation →</a>
+          <a class="btn outline-gold" href="services.html">Explore Our Services</a>
         </div>
       </div>
     </section>
 
-    <!-- Get in Touch & Consultation Form -->
-    <section id="consultation-form" class="section reveal">
-      <div class="wrap split">
-        <div>
-          <span class="eyebrow">Contact Details</span>
-          <h2 style="font-size:clamp(28px,3.2vw,34px);color:var(--primary);margin:10px 0 12px">Eastern Region, Saudi Arabia</h2>
-          <p class="muted" style="margin-bottom:22px">Connect with Brilliant International Solutions (<strong>www.brilliant-global.com.sa</strong>) using the consultation form or our office details below.</p>
-          <div class="card feature">
-            <div class="ico">📍</div>
-            <div>
-              <h3>Office Address &amp; Building</h3>
-              <p>Eastern Region, Kingdom of Saudi Arabia<br>Address, Building &amp; P.O. Box details to be confirmed</p>
-            </div>
-          </div>
-          <div class="card feature" style="margin-top:14px">
-            <div class="ico">✉</div>
-            <div>
-              <h3>Webmail &amp; Domain</h3>
-              <p>www.brilliant-global.com.sa<br>Official webmail address to be added</p>
-            </div>
-          </div>
-          <div class="card feature" style="margin-top:14px">
-            <div class="ico">☎</div>
-            <div>
-              <h3>Office Contact</h3>
-              <p>Official office phone &amp; WhatsApp to be added</p>
-            </div>
-          </div>
+    <!-- Two Pathway Cards: For Schools | For Parents & Learners -->
+    <section class="section soft">
+      <div class="wrap">
+        <div class="section-head" data-aos="fade-up">
+          <span class="eyebrow">Tailored Pathways</span>
+          <h2>How Can We Support You Today?</h2>
+          <p>Select the pathway that best matches your institution or personal learning goals.</p>
         </div>
 
-        <div class="card">
-          <h2 style="margin-top:0;color:var(--primary)">Get in Touch</h2>
-          <p class="muted" style="font-size:13.5px;margin-bottom:18px">Request a complimentary assessment or book your free consultation below. Fields marked <span style="color:#dc2626">*</span> are required.</p>
-          <form id="consultation-form-el" class="form" novalidate>
-            <div class="form-row">
-              <div class="field">
-                <label for="f-name">Your Name / Chairman Message <span class="req">*</span></label>
-                <input id="f-name" required placeholder="e.g. Dr. Ahmed Al-Mansoor">
-                <span class="field-error">Please enter your name or message.</span>
-              </div>
-              <div class="field">
-                <label for="f-org">Institution / Organization <span class="req">*</span></label>
-                <input id="f-org" required placeholder="e.g. Al Khobar International School">
-                <span class="field-error">Please enter your institution name.</span>
-              </div>
+        <div class="row g-4">
+          <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="0">
+            <div class="card">
+              <div class="ico" aria-hidden="true"><i data-lucide="building-2"></i></div>
+              <h3>For Schools &amp; Institutions</h3>
+              <p style="margin-bottom:14px">Dedicated advisory for principals, boards, and senior leadership teams across K–12 and international curricula.</p>
+              <ul class="checks" style="margin:12px 0 20px">
+                <li>Institutional Assessment &amp; Readiness</li>
+                <li>AI &amp; Robotics Strategy &amp; Lab Setup</li>
+                <li>Campus Operations, Staffing &amp; Facilities</li>
+              </ul>
+              <a class="btn primary" href="#consultation-form">Request a Meeting →</a>
             </div>
+          </div>
 
-            <div class="form-row">
-              <div class="field">
-                <label for="f-email">Email Address <span class="req">*</span></label>
-                <input id="f-email" type="email" required placeholder="name@school.edu.sa">
-                <span class="field-error">Please enter a valid email address.</span>
-              </div>
-              <div class="field">
-                <label for="f-phone">Phone / WhatsApp <span class="req">*</span></label>
-                <input id="f-phone" type="tel" required placeholder="+966 5X XXX XXXX">
-                <span class="field-error">Please enter a contact phone number.</span>
-              </div>
+          <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="120">
+            <div class="card">
+              <div class="ico" aria-hidden="true"><i data-lucide="graduation-cap"></i></div>
+              <h3>For Parents &amp; Learners</h3>
+              <p style="margin-bottom:14px">Personalized academic guidance, skill evaluations, and curated AI &amp; robotics learning pathways.</p>
+              <ul class="checks" style="margin:12px 0 20px">
+                <li>Personal Learning Consultation</li>
+                <li>Course &amp; Robotics Track Guidance</li>
+                <li>Skills Evaluation &amp; Study Resources</li>
+              </ul>
+              <a class="btn" href="steam.html">Explore Learning Options →</a>
             </div>
-
-            <div class="field">
-              <label for="f-type">Area of Interest</label>
-              <select id="f-type">
-                <option value="">Select Enquiry Type</option>
-                <option>For Schools — Free Institutional Needs Assessment</option>
-                <option>For Learners &amp; Parents — Course &amp; Skill Evaluation</option>
-                <option>AI &amp; Robotics Consulting / Smart Classrooms</option>
-                <option>Campus Operations, Facilities &amp; Staffing</option>
-                <option>BIS Learning Hub &amp; Book Store</option>
-              </select>
-            </div>
-
-            <div class="field">
-              <label for="f-notes">Project Details (Optional)</label>
-              <textarea id="f-notes" placeholder="Tell us about your AI-readiness, operational goals, or course interests"></textarea>
-            </div>
-
-            <button class="btn primary" type="submit">Book My Free Consultation →</button>
-
-            <div id="form-error" class="form-alert error" role="alert">
-              <span>⚠</span>
-              <span>Please review the highlighted fields above and enter valid contact details before submitting.</span>
-            </div>
-
-            <div id="form-success" class="form-alert success" role="status">
-              <span>✓</span>
-              <span>Thank you! Your free consultation request has been received in this prototype. Connect this form to your webmail or CRM before launch.</span>
-            </div>
-          </form>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section soft reveal">
+    <!-- Contact Information + Consultation Form -->
+    <section id="consultation-form" class="section">
       <div class="wrap">
-        <div class="section-head">
-          <span class="eyebrow">Location Map</span>
-          <h2>Eastern Region, Saudi Arabia</h2>
-          <p>Interactive map embed will be linked once exact building coordinates are confirmed.</p>
-        </div>
-        <div style="min-height:210px;border:1px solid var(--line);border-radius:var(--radius-lg);background:linear-gradient(135deg,var(--sage-soft),var(--accent-soft));display:grid;place-items:center;text-align:center;padding:28px">
-          <div>
-            <div style="font-size:34px;margin-bottom:6px">📍</div>
-            <strong style="color:var(--primary);font-size:18px">Eastern Region, Kingdom of Saudi Arabia</strong>
-            <p class="muted" style="margin:6px 0 0">www.brilliant-global.com.sa · Exact office &amp; building pin to be confirmed</p>
+        <div class="row g-5 align-items-start">
+          <!-- Left Column: Contact Info -->
+          <div class="col-12 col-lg-5" data-aos="fade-right">
+            <div class="gold-accent-line"></div>
+            <span class="eyebrow">Talk to Our Consultants</span>
+            <h2 style="margin-top:8px">Direct Channels &amp; Office Details</h2>
+            <p class="muted" style="margin-bottom:22px">Reach out to our education consultants in the Eastern Region, Saudi Arabia. Replace placeholder office, email, and phone details with confirmed contact information before launch.</p>
+
+            <div class="card feature" style="margin-bottom:14px">
+              <div class="ico" aria-hidden="true"><i data-lucide="map-pin"></i></div>
+              <div>
+                <h3>Office Location</h3>
+                <p>Eastern Region, Kingdom of Saudi Arabia<br><small class="muted">Building &amp; street address to be confirmed</small></p>
+              </div>
+            </div>
+
+            <div class="card feature" style="margin-bottom:14px">
+              <div class="ico" aria-hidden="true"><i data-lucide="mail"></i></div>
+              <div>
+                <h3>Email Address</h3>
+                <p>info@brilliant-global.com.sa <small class="muted">(confirm official webmail)</small></p>
+              </div>
+            </div>
+
+            <div class="card feature" style="margin-bottom:14px">
+              <div class="ico" aria-hidden="true"><i data-lucide="phone"></i></div>
+              <div>
+                <h3>Phone &amp; WhatsApp</h3>
+                <p>+966 XX XXX XXXX <small class="muted">(add official office &amp; WhatsApp)</small></p>
+              </div>
+            </div>
+
+            <div class="card feature" style="margin-bottom:18px">
+              <div class="ico" aria-hidden="true"><i data-lucide="clock"></i></div>
+              <div>
+                <h3>Business Hours</h3>
+                <p>Sunday – Thursday · 8:00 AM – 5:00 PM (AST)</p>
+              </div>
+            </div>
+
+            <div>
+              <strong style="font-size:13px;text-transform:uppercase;letter-spacing:1px;color:var(--primary-deep)">Connect With Us</strong>
+              <div class="social-pills">
+                <a class="social-pill" href="https://www.brilliant-global.com.sa" target="_blank" rel="noopener"><i data-lucide="globe" style="width:14px;height:14px"></i> Website</a>
+                <a class="social-pill" href="#consultation-form"><i data-lucide="linkedin" style="width:14px;height:14px"></i> LinkedIn</a>
+                <a class="social-pill" href="#consultation-form"><i data-lucide="message-circle" style="width:14px;height:14px"></i> WhatsApp</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: 8-Field Consultation Form -->
+          <div class="col-12 col-lg-7" data-aos="fade-left">
+            <div class="card">
+              <h2 style="margin-top:0">Schedule Your Consultation</h2>
+              <p class="muted" style="font-size:13.5px;margin-bottom:20px">Complete the form below and our team will respond promptly. Connect this form to your approved email or CRM service before publishing.</p>
+
+              <form id="consultation-form-el" class="form" novalidate>
+                <div class="form-row">
+                  <div class="field">
+                    <label for="f-name">1. Full Name <span class="req">*</span></label>
+                    <input id="f-name" required placeholder="e.g. Dr. Ahmed Al-Mansoor">
+                    <span class="field-error">Please enter your full name.</span>
+                  </div>
+                  <div class="field">
+                    <label for="f-org">2. School / Organization <span class="req">*</span></label>
+                    <input id="f-org" required placeholder="e.g. Al Khobar International School">
+                    <span class="field-error">Please enter your school or organization.</span>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="field">
+                    <label for="f-email">3. Email Address <span class="req">*</span></label>
+                    <input id="f-email" type="email" required placeholder="name@school.edu.sa">
+                    <span class="field-error">Please enter a valid email address.</span>
+                  </div>
+                  <div class="field">
+                    <label for="f-phone">4. Phone / WhatsApp <span class="req">*</span></label>
+                    <input id="f-phone" type="tel" required placeholder="+966 5X XXX XXXX">
+                    <span class="field-error">Please enter a valid phone or WhatsApp number.</span>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="field">
+                    <label for="f-type">5. I'm Interested In <span class="req">*</span></label>
+                    <select id="f-type" required>
+                      <option value="">Select an area of interest</option>
+                      <option>Institutional Needs Assessment (For Schools)</option>
+                      <option>AI &amp; Robotics Consulting / Smart Classrooms</option>
+                      <option>Campus Operations, Facilities &amp; Staffing</option>
+                      <option>AI Student Transportation Logistics</option>
+                      <option>BIS Academy (Online Courses &amp; Book Store)</option>
+                      <option>Personal Learning Consultation (Parents &amp; Learners)</option>
+                    </select>
+                    <span class="field-error">Please select what you are interested in.</span>
+                  </div>
+                  <div class="field">
+                    <label for="f-date">6. Preferred Consultation Date</label>
+                    <input id="f-date" type="date">
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="f-notes">7. Tell Us About Your Requirements</label>
+                  <textarea id="f-notes" placeholder="Share your school's curriculum, AI-readiness goals, operational needs, or learning interests"></textarea>
+                </div>
+
+                <button class="btn primary" type="submit">Submit Request →</button>
+
+                <div id="form-error" class="form-alert error" role="alert">
+                  <span>⚠</span>
+                  <span>Please complete the highlighted required fields before submitting your request.</span>
+                </div>
+
+                <div id="form-success" class="form-alert success" role="status">
+                  <span>✓</span>
+                  <span>Request submitted! In production, connect this form to your official email or CRM endpoint to receive live submissions.</span>
+                </div>
+              </form>
+            </div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- Connecting Education Across Borders -->
+    <section class="navy-section" style="padding:64px 0">
+      <div class="wrap">
+        <div class="row g-4 align-items-center">
+          <div class="col-12 col-lg-7" data-aos="fade-right">
+            <span class="eyebrow">Regional Presence</span>
+            <h2 style="color:#ffffff;margin:8px 0 12px">Connecting Education Across Borders</h2>
+            <p style="color:#dce3ec;margin:0">Operating from the Eastern Region of Saudi Arabia, Brilliant International Solutions partners with institutions delivering IB, American, and national curricula—bringing global educational standards and AI-driven innovation to local classrooms.</p>
+          </div>
+          <div class="col-12 col-lg-5" data-aos="fade-left">
+            <div class="bis-feature-card" style="padding:24px">
+              <strong style="color:var(--gold);font-size:14px;display:block;margin-bottom:6px">CONFIRMED OPERATING BASE</strong>
+              <h3 style="margin:0 0 6px">Eastern Region, Kingdom of Saudi Arabia</h3>
+              <p style="margin:0">Serving K–12 schools, educators, parents, and learners across Dammam, Al Khobar, and the wider Kingdom.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location Map & Address Card -->
+    <section class="section soft">
+      <div class="wrap">
+        <div class="section-head" data-aos="fade-up">
+          <span class="eyebrow">Visit Our Office</span>
+          <h2>Location &amp; Directions</h2>
+          <p>Interactive Google Maps integration can be embedded once the exact office building is confirmed.</p>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <div class="col-12 col-lg-8" data-aos="fade-up">
+            <div class="map-frame h-100">
+              <div>
+                <i data-lucide="map" style="width:40px;height:40px;color:var(--primary);margin-bottom:10px"></i>
+                <h3 style="margin:0 0 6px">Google Maps Location (Pending Office Pin)</h3>
+                <p class="muted" style="max-width:440px;margin:0 auto">Eastern Region, Kingdom of Saudi Arabia. Embed your live Google Maps iframe here once the building address is finalized.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-4" data-aos="fade-up" data-aos-delay="120">
+            <div class="card">
+              <div class="ico" aria-hidden="true"><i data-lucide="navigation"></i></div>
+              <h3>Office Address</h3>
+              <p style="margin-bottom:14px"><strong>Brilliant International Solutions</strong><br>Eastern Region, Kingdom of Saudi Arabia<br>P.O. Box &amp; Building details to be confirmed</p>
+              <p style="margin-bottom:20px"><strong>Domain:</strong> www.brilliant-global.com.sa</p>
+              <a class="btn primary" href="https://maps.google.com/?q=Eastern+Province+Saudi+Arabia" target="_blank" rel="noopener">Get Directions →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head" data-aos="fade-up">
+          <span class="eyebrow">Common Questions</span>
+          <h2>Frequently Asked Questions</h2>
+          <p>Quick answers before booking your consultation.</p>
+        </div>
+
+        <div class="faq-list" data-aos="fade-up">
+          <div class="faq-item open">
+            <button type="button" class="faq-q">
+              <span>What happens during the complimentary school assessment?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a" style="max-height:200px">
+              <div class="faq-a-inner">Our consultants review your school's current AI-readiness, curriculum goals, facilities, and operational workflows to outline practical high-impact opportunities.</div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q">
+              <span>Can parents and individual learners book a consultation?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              <div class="faq-a-inner">Yes. Parents and learners can request a free skill evaluation and course recommendation for BIS Academy online programs, robotics labs, or study materials.</div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q">
+              <span>Do you support IB, American, and national curricula?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              <div class="faq-a-inner">Yes. Our AI, robotics, and operational consulting services are tailored to align with IB, American, and local MoE standards.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing Full-Width Navy CTA -->
+    <section class="full-navy-cta">
+      <div class="wrap" data-aos="fade-up">
+        <span class="about-hero-label">START THE CONVERSATION</span>
+        <h2>Ready to Transform Your Educational Vision into Reality?</h2>
+        <p>Let's discuss how Brilliant International Solutions can support your institution.</p>
+        <a class="btn" href="#consultation-form">Schedule Your Consultation →</a>
       </div>
     </section>
   </main>
@@ -251,23 +399,23 @@
         <div>
           <h4>Explore</h4>
           <a href="index.html">Home</a>
-          <a href="about.html">Our Approach</a>
+          <a href="about.html">About &amp; Approach</a>
           <a href="services.html">Services</a>
-          <a href="steam.html">BIS Academy</a>
+          <a href="steam.html">Courses &amp; Store</a>
           <a href="contact.html">Contact Us</a>
         </div>
         <div>
           <h4>Our Focus</h4>
-          <a href="services.html">AI &amp; Robotics Consulting</a>
-          <a href="services.html">Facilities &amp; Campus Ops</a>
-          <a href="steam.html">BIS Learning Hub</a>
-          <a href="contact.html">Free Assessment</a>
+          <a href="services.html#catalogue">AI &amp; Robotics Consulting</a>
+          <a href="services.html#logistics">Facilities &amp; Transport</a>
+          <a href="steam.html">BIS Academy</a>
+          <a href="#consultation-form">Free Assessment</a>
         </div>
         <div>
           <h4>Contact</h4>
           <p>Eastern Region<br>Kingdom of Saudi Arabia</p>
           <p>www.brilliant-global.com.sa</p>
-          <a href="contact.html">Book a Consultation →</a>
+          <a href="#consultation-form">Schedule Your Consultation →</a>
         </div>
       </div>
       <div class="copyright">
@@ -276,5 +424,19 @@
       </div>
     </div>
   </footer>
+
+  <!-- Floating WhatsApp Quick Action -->
+  <a class="whatsapp-fab" href="https://wa.me/" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i data-lucide="message-circle" style="width:18px;height:18px"></i>
+    <span>WhatsApp</span>
+  </a>
+
+  <!-- AOS & Lucide Initialization -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    AOS.init({ duration: 650, once: true, offset: 50 });
+    lucide.createIcons();
+  </script>
 </body>
 </html>
