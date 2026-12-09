@@ -399,3 +399,241 @@ function initDetailModal() {
     if (e.key === 'Escape' && modal.classList.contains('open')) closeModal();
   });
 }
+
+
+/* ---------- AI Agent ("Let's Chat") Popup Controller ---------- */
+document.addEventListener('DOMContentLoaded', () => {
+  initAiChat();
+});
+
+function initAiChat() {
+  // Auto-inject chatbot on inner pages if not already in HTML
+  if (!document.getElementById('chat-fab')) {
+    const wrapper = document.createElement('div');
+    wrapper.innerHTML = `
+      <div id="chat-box" class="chat-box" role="dialog" aria-label="BIS AI Assistant">
+        <div class="chat-head">
+          <div>
+            <strong>BIS Assistant</strong>
+            <small>Instant Answers · No Backend Needed</small>
+          </div>
+          <button type="button" id="chat-close" class="chat-close" aria-label="Close chat">×</button>
+        </div>
+        <div id="chat-messages" class="chat-messages">
+          <div class="chat-msg bot">Hello! Welcome to Brilliant International Solutions (BIS). Choose a question below or type your own.</div>
+        </div>
+        <div class="chat-quick">
+          <button type="button" class="chat-chip">What services do you offer?</button>
+          <button type="button" class="chat-chip">AI &amp; Robotics Labs</button>
+          <button type="button" class="chat-chip">MoE Facilities &amp; Safety</button>
+          <button type="button" class="chat-chip">BIS Academy &amp; Store</button>
+          <button type="button" class="chat-chip">4-Stage Approach</button>
+          <button type="button" class="chat-chip">Book Free Consultation</button>
+        </div>
+        <form id="chat-form" class="chat-form">
+          <input id="chat-input" type="text" placeholder="Ask a question..." autocomplete="off">
+          <button type="submit">Send</button>
+        </form>
+      </div>
+      <button type="button" id="chat-fab" class="chat-fab" aria-label="Let's chat with BIS Assistant">
+        <span class="chat-dot"></span>
+        <span>💬 Let’s chat</span>
+      </button>
+    `;
+    document.body.appendChild(wrapper);
+  }
+
+  const fab = document.getElementById('chat-fab');
+  const box = document.getElementById('chat-box');
+  const closeBtn = document.getElementById('chat-close');
+  const form = document.getElementById('chat-form');
+  const input = document.getElementById('chat-input');
+  const msgs = document.getElementById('chat-messages');
+  const quickWrap = box ? box.querySelector('.chat-quick') : null;
+
+  if (!fab || !box) return;
+
+  // Ensure all 6 predefined chips are available on index.html too
+  if (quickWrap) {
+    quickWrap.innerHTML = `
+      <button type="button" class="chat-chip">What services do you offer?</button>
+      <button type="button" class="chat-chip">AI &amp; Robotics Labs</button>
+      <button type="button" class="chat-chip">MoE Facilities &amp; Safety</button>
+      <button type="button" class="chat-chip">BIS Academy &amp; Store</button>
+      <button type="button" class="chat-chip">4-Stage Approach</button>
+      <button type="button" class="chat-chip">Book Free Consultation</button>
+    `;
+  }
+
+  const CHAT_QA = [
+    {
+      keys: ['what services', 'service', 'offer', 'solutions'],
+      answer: 'BIS offers AI & Robotics Consulting, AI-Compliant Facilities Management, Campus Operations & Sourcing, School Events & Dome Shows, BIS Learning Hub-Store, and Special Needs Resources.',
+      link: { href: 'services.html', label: 'View All Services →' }
+    },
+    {
+      keys: ['robot', 'ai', 'lab', 'smart classroom', 'prompt'],
+      answer: 'We align AI & Robotics curricula, budgets, experimental robotics labs, smart classrooms, and object-oriented prompting for IB, American, and national schools.',
+      link: { href: 'services.html#catalogue', label: 'Explore AI & Lab Kits →' }
+    },
+    {
+      keys: ['facilit', 'moe', 'clean', 'hygiene', 'safety', 'transport', 'bus'],
+      answer: 'Our Facilities & Campus Support meets MoE accreditation standards with modern hygiene, AI-enabled campus safety, and an integrated AI student transportation tracking loop.',
+      link: { href: 'services.html#logistics', label: 'See Campus & Transport →' }
+    },
+    {
+      keys: ['academy', 'hub', 'store', 'course', 'book', 'lms', 'parent', 'student'],
+      answer: 'BIS Academy (Limitless LMS) offers self-paced & instructor-led AI courses, interactive assessments, and a Book Library & Store for individuals and bulk school orders.',
+      link: { href: 'steam.html', label: 'Visit BIS Academy →' }
+    },
+    {
+      keys: ['approach', 'stage', 'method', 'elevation', 'how'],
+      answer: 'Our BIS Elevation methodology follows 4 stages: 1) Engage & Diagnostic Evaluation, 2) Tailored Blueprinting, 3) Hands-On Implementation, and 4) Continuous Measurement.',
+      link: { href: 'about.html#methodology', label: 'Read Our Approach →' }
+    },
+    {
+      keys: ['consult', 'book', 'assess', 'free', 'price', 'cost', 'contact', 'location', 'where'],
+      answer: 'You can schedule a free school consultation or claim a complimentary assessment for your school or learner in Eastern Region, KSA.',
+      link: { href: 'contact.html#consultation-form', label: 'Book Free Consultation →' }
+    },
+    {
+      keys: ['hi', 'hello', 'hey', 'salam', 'marhaba'],
+      answer: 'Hello! Welcome to Brilliant International Solutions (BIS). Tap any topic above or ask about our AI Labs, School Services, BIS Academy, or Free Assessment.'
+    }
+  ];
+
+  fab.addEventListener('click', () => {
+    box.classList.toggle('open');
+    if (box.classList.contains('open') && input) input.focus();
+  });
+
+  if (closeBtn) {
+    closeBtn.addEventListener('click', () => box.classList.remove('open'));
+  }
+
+  function addMessage(text, who, link) {
+    if (!msgs) return null;
+    const div = document.createElement('div');
+    div.className = `chat-msg ${who}`;
+    div.textContent = text;
+    if (link) {
+      const a = document.createElement('a');
+      a.href = link.href;
+      a.textContent = link.label;
+      a.style.cssText = 'display:block;margin-top:6px;font-weight:700;color:var(--primary);text-decoration:underline;';
+      div.appendChild(a);
+    }
+    msgs.appendChild(div);
+    msgs.scrollTop = msgs.scrollHeight;
+    return div;
+  }
+
+  function findAnswer(query) {
+    const q = query.toLowerCase();
+    for (const item of CHAT_QA) {
+      if (item.keys.some(k => q.includes(k))) {
+        return item;
+      }
+    }
+    return {
+      answer: 'Thanks for asking! I can help with BIS Services, AI & Robotics Labs, MoE Facilities, BIS Academy & Store, Our 4-Stage Approach, or Free Consultations.',
+      link: { href: 'contact.html#consultation-form', label: 'Talk to Our Experts →' }
+    };
+  }
+
+  function handleUserQuery(text) {
+    addMessage(text, 'user');
+    const typing = addMessage('Typing...', 'bot typing');
+    setTimeout(() => {
+      if (typing) typing.remove();
+      const res = findAnswer(text);
+      addMessage(res.answer, 'bot', res.link);
+    }, 350);
+  }
+
+  box.querySelectorAll('.chat-chip').forEach(chip => {
+    chip.addEventListener('click', () => handleUserQuery(chip.textContent.trim()));
+  });
+
+  if (form && input) {
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const val = input.value.trim();
+      if (!val) return;
+      input.value = '';
+      handleUserQuery(val);
+    });
+  }
+}
+
+
+/* ---------- Consultation Form Validation, Loading & Status Alerts ---------- */
+document.addEventListener('DOMContentLoaded', () => {
+  initConsultationForm();
+});
+
+function initConsultationForm() {
+  const form = document.getElementById('consultation-form-el');
+  if (!form) return;
+
+  const submitBtn = form.querySelector('button[type="submit"]');
+  const successAlert = document.getElementById('form-success');
+  const errorAlert = document.getElementById('form-error');
+  const fields = form.querySelectorAll('.field');
+
+  function clearAlerts() {
+    if (successAlert) successAlert.classList.remove('show');
+    if (errorAlert) errorAlert.classList.remove('show');
+    fields.forEach(f => f.classList.remove('has-error'));
+  }
+
+  fields.forEach(f => {
+    const input = f.querySelector('input, select, textarea');
+    if (input) {
+      input.addEventListener('input', () => f.classList.remove('has-error'));
+    }
+  });
+
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    clearAlerts();
+
+    let valid = true;
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    fields.forEach(f => {
+      const input = f.querySelector('input, select, textarea');
+      if (!input) return;
+      const val = input.value.trim();
+
+      if (input.hasAttribute('required') && !val) {
+        f.classList.add('has-error');
+        valid = false;
+      } else if (input.type === 'email' && val && !emailPattern.test(val)) {
+        f.classList.add('has-error');
+        valid = false;
+      }
+    });
+
+    if (!valid) {
+      if (errorAlert) errorAlert.classList.add('show');
+      const firstInvalid = form.querySelector('.field.has-error input, .field.has-error select');
+      if (firstInvalid) firstInvalid.focus();
+      return;
+    }
+
+    // Show loading indicator on submit button
+    const originalHtml = submitBtn.innerHTML;
+    submitBtn.classList.add('loading');
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = '<span class="spinner" aria-hidden="true"></span><span>Sending Request...</span>';
+
+    setTimeout(() => {
+      submitBtn.classList.remove('loading');
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = originalHtml;
+      form.reset();
+      if (successAlert) successAlert.classList.add('show');
+    }, 900);
+  });
+}
