@@ -402,8 +402,34 @@ function initDetailModal() {
 
 
 /* ---------- AI Agent ("Let's Chat") Popup Controller ---------- */
-document.addEventListener('DOMContentLoaded', () => {
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initAiChat);
+} else {
   initAiChat();
+}
+
+// Bulletproof delegated click handler so Let's chat & Live chat always toggle
+document.addEventListener('click', e => {
+  const fabBtn = e.target.closest('#chat-fab');
+  const openTrigger = e.target.closest('[data-open-chat]');
+  const closeBtn = e.target.closest('#chat-close');
+  const box = document.getElementById('chat-box');
+  const input = document.getElementById('chat-input');
+
+  if (!box) return;
+
+  if (fabBtn) {
+    e.preventDefault();
+    box.classList.toggle('open');
+    if (box.classList.contains('open') && input) input.focus();
+  } else if (openTrigger) {
+    e.preventDefault();
+    box.classList.add('open');
+    if (input) input.focus();
+  } else if (closeBtn) {
+    e.preventDefault();
+    box.classList.remove('open');
+  }
 });
 
 function initAiChat() {
@@ -445,7 +471,6 @@ function initAiChat() {
 
   const fab = document.getElementById('chat-fab');
   const box = document.getElementById('chat-box');
-  const closeBtn = document.getElementById('chat-close');
   const form = document.getElementById('chat-form');
   const input = document.getElementById('chat-input');
   const msgs = document.getElementById('chat-messages');
@@ -501,15 +526,6 @@ function initAiChat() {
       answer: 'Hello! Welcome to Brilliant International Solutions (BIS). Tap any topic above or ask about our AI Labs, School Services, BIS Academy, or Free Assessment.'
     }
   ];
-
-  fab.addEventListener('click', () => {
-    box.classList.toggle('open');
-    if (box.classList.contains('open') && input) input.focus();
-  });
-
-  if (closeBtn) {
-    closeBtn.addEventListener('click', () => box.classList.remove('open'));
-  }
 
   function addMessage(text, who, link) {
     if (!msgs) return null;

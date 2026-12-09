@@ -3445,3 +3445,116 @@ body.page-home .pillar-icon svg {
   width: 22px;
   height: 22px;
 }
+
+
+/* ==========================================================================
+   Zero Horizontal Overflow & Cross-Device Polish (Phone, Tablet & Windows)
+   ========================================================================== */
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+main,
+section,
+.header,
+.footer,
+.hero-slider,
+.pagehero,
+.about-hero-split,
+.navy-section,
+.full-navy-cta {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+/* Ensure .wrap has horizontal padding so Bootstrap .row negative margins never overflow */
+.wrap {
+  width: min(1184px, 100%);
+  padding-inline: 16px;
+  margin-inline: auto;
+}
+
+.carousel {
+  max-width: 100%;
+  overflow: hidden;
+}
+
+img,
+svg {
+  max-width: 100%;
+}
+
+h1, h2, h3, p {
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 980px) {
+  .wrap {
+    padding-inline: 18px;
+  }
+  .about-hero-frame,
+  .about-photo-frame,
+  .photo,
+  .tab-visual {
+    box-shadow: 10px 10px 0 var(--accent);
+  }
+}
+
+@media (max-width: 680px) {
+  .wrap {
+    padding-inline: 16px;
+  }
+  .topbar .wrap {
+    flex-direction: column;
+    gap: 4px;
+    text-align: center;
+  }
+  .topbar .wrap span:last-child {
+    display: inline-flex;
+  }
+  .about-hero-split {
+    padding: 48px 0;
+  }
+  .about-hero-frame,
+  .about-photo-frame,
+  .photo,
+  .tab-visual {
+    min-height: 240px;
+    box-shadow: 6px 6px 0 var(--accent);
+  }
+  .about-hero-frame img,
+  .about-photo-frame img {
+    min-height: 240px;
+  }
+  .elevation-board {
+    padding: 16px;
+  }
+  .elev-quad {
+    padding: 16px;
+  }
+  .chat-box {
+    right: 12px;
+    left: 12px;
+    width: auto;
+    bottom: 72px;
+  }
+  .detail-dialog {
+    width: calc(100vw - 24px);
+  }
+}
+
+/* ---------- Bulletproof Chat Stacking & Visibility ---------- */
+.chat-fab {
+  z-index: 9998 !important;
+}
+
+.chat-box {
+  z-index: 9999 !important;
+}
+
+.chat-box.open {
+  display: flex !important;
+}
